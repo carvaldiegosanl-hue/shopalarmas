@@ -7,8 +7,8 @@ desktop.ini
 .vscode/
 .idea/
 
-# Dependencias / build
+# Dependencias
 node_modules/
 
-# Netlify
-.netlify/
+# Nota: styles.css SI se versiona a proposito. Es el CSS ya compilado y es lo
+# que GitHub Pages publica; sin el, el sitio se veria sin estilos.
