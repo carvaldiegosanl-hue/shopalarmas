@@ -52,5 +52,7 @@ Si reemplazas una imagen, genera también su versión WebP y actualiza la refere
 
 - [ ] **Política de tratamiento de datos.** El formulario ya pide autorización expresa (Ley 1581 de 2012), pero falta publicar la política a la que debería enlazar ese texto.
 - [ ] **Identificación del comerciante** en el pie de página: razón social, NIT y dirección (Ley 1480 de 2011 para comercio electrónico).
-- [ ] **Respaldo de las afirmaciones comerciales** de la barra de confianza: "Empresa Certificada", "Aliado Estratégico", "100% Asegurado" y "Entrega promedio 24-48h".
+- [ ] **Respaldo de las afirmaciones comerciales.** Se retiraron "Empresa Certificada", "Aliado Estratégico", "Soporte 24/7", "100% Asegurado" y "Entrega promedio 24-48h" por no tener respaldo publicado. Volver a ponerlas solo con el dato que las demuestre.
+- [ ] **Fotos reales** de instalaciones y equipo, para sustituir las ilustrativas (`img_portada`, `img_camara`, `img_gps_moto`, `img_instalacion`).
+- [ ] **Video de demostración real.** `SHOPALARMAS.mp4` solo muestra el logo animado, por eso ya no aparece en la página.
 - [ ] **Dominio propio.** Un dominio como `shopalarmas.com.co` mejora la credibilidad y el posicionamiento frente a la URL de github.io. Al configurarlo hay que actualizar `og:url`, `canonical`, `sitemap.xml` y el JSON-LD.

@@ -8,20 +8,42 @@
   html {
     scroll-padding-top: 88px;
   }
+
+  :focus-visible {
+    outline: 3px solid theme('colors.brand-cyan');
+    outline-offset: 2px;
+  }
+}
+
+/* Piezas compartidas: un solo estilo de boton, enlace y titulo en todo el sitio. */
+@layer components {
+  .btn {
+    @apply inline-flex items-center justify-center gap-2 min-h-[52px] px-7 py-3 rounded-xl text-base font-semibold text-center transition-colors duration-200 disabled:opacity-60 disabled:cursor-not-allowed;
+  }
+
+  .btn-compact {
+    @apply min-h-[44px] px-5 py-2;
+  }
+
+  .btn-primary {
+    @apply bg-brand-red text-white hover:bg-brand-red-dark;
+  }
+
+  .btn-secondary {
+    @apply bg-white text-brand-navy border border-brand-navy/30 hover:border-brand-navy;
+  }
+
+  .enlace-wa {
+    @apply mt-auto self-start inline-flex items-center gap-2 min-h-[44px] font-semibold underline decoration-transparent underline-offset-4 hover:decoration-current transition-colors;
+  }
+
+  .titulo-seccion {
+    @apply text-[28px] leading-[1.2] md:text-4xl font-bold tracking-tight text-brand-navy max-w-3xl text-balance;
+  }
 }
 
 .material-symbols-outlined {
   font-variation-settings: 'FILL' 0, 'wght' 400, 'GRAD' 0, 'opsz' 24;
-}
-
-.security-card-shadow {
-  box-shadow: 0 4px 20px rgba(13, 28, 50, 0.04);
-  transition: all 0.25s ease;
-}
-
-.security-card-shadow:hover {
-  box-shadow: 0 10px 30px rgba(13, 28, 50, 0.08);
-  transform: translateY(-4px);
 }
 
 .gradient-mesh {
@@ -30,20 +52,14 @@
     radial-gradient(at 100% 100%, rgba(239, 35, 60, 0.06) 0%, transparent 50%);
 }
 
-@keyframes pulse-wa {
-  0% {
-    box-shadow: 0 0 0 0 rgba(37, 211, 102, 0.6);
-  }
-  70% {
-    box-shadow: 0 0 0 14px rgba(37, 211, 102, 0);
-  }
-  100% {
-    box-shadow: 0 0 0 0 rgba(37, 211, 102, 0);
-  }
+/* Boton flotante de WhatsApp */
+#wa-flotante {
+  transition: opacity 0.2s ease, visibility 0.2s;
 }
 
-.wa-pulse {
-  animation: pulse-wa 2.2s infinite;
+#wa-flotante.oculto {
+  opacity: 0;
+  visibility: hidden;
 }
 
 @keyframes toast-in {

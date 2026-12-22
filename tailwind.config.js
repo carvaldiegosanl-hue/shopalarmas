@@ -14,7 +14,10 @@ module.exports = {
         surface: '#f7f9fb',
         'on-surface': '#191c1e',
         'outline-variant': '#c5c6cd',
-        'brand-red': '#EF233C',
+        // Un poco mas oscuro que el rojo del logo (#EF233C) para que el texto
+        // blanco de los botones se lea bien (contraste minimo 4,5:1).
+        'brand-red': '#D91E36',
+        'brand-red-dark': '#B3172B',
         'brand-navy': '#0d1c32',
         'brand-cyan': '#50d9fe',
       },
